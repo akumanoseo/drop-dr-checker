@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Входные данные пользователя и результаты — не публикуем
+input/*
+!input/.gitkeep
+!input/example.txt
+результат.xlsx
+*.xlsx

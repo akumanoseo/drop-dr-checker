@@ -1,0 +1,4 @@
+httpx>=0.27
+tldextract>=5.1
+dnspython>=2.6
+openpyxl>=3.1

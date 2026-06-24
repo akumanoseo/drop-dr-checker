@@ -1,0 +1,4 @@
+https://www.example-site.com/some/path?utm=1
+http://https//www.another-domain.org/article/123
+sub.blog.olddomain.co.uk:8080/page
+topdissertation.org
